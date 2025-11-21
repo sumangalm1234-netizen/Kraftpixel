@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: gray;
+  line-height: 1.6;
+  background: #fff;
+}
+h1 {
+  color: #31694E;
+}
+a { text-decoration: none; color: inherit; }
+label{
+    color: black;
+}
+
+.btn {
+  background: #31694E;
+  color: #fff;
+  border: none;
+  padding: 0.7rem 1.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  color: #31694E;
+  padding: 1rem 1.5rem;
+}
+.logo { font-weight: 700; font-size: 1.5rem; }
+.menu { display: none; flex-direction: column; width: 100%; background: #1e88e5; position: absolute; top: 60px; left: 0; }
+.menu a { padding: 1rem; color: black; display: block; }
+.menu.show { display: flex; }
+.menu-btn { font-size: 1.5rem; background: none; border: none; color: black; }
+
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+.hero img {
+  width: 100%;
+  border-radius: 8px;
+  margin-top: 1rem;
+}
+.hero h1 { color: #31694E; margin-bottom: 1rem; }
+
+
+section {
+  padding: 2rem 1rem;
+  text-align: center;
+}
+.grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+.card {
+  background: #f6f7f9;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+.card i { font-size: 2rem; color: black; margin-bottom: 1rem; }
+.card ul { list-style: none; text-align: left; margin: 1rem 0; }
+.card li { margin: 0.5rem 0; }
+
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  max-width: 400px;
+  margin: 0 auto;
+  text-align: left;
+}
+input, textarea {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 0.7rem;
+  width: 100%;
+}
+
+.footer {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+.footer a { color: white; margin: 0 0.5rem; font-size: 1.2rem; }
+
+@media (min-width: 768px) {
+
+  .menu { display: flex; flex-direction: row; position: static; background: none; width: auto; }
+  .menu-btn { display: none; }
+  .menu a { padding: 0 1rem; }
+  .hero { flex-direction: row; text-align: left; align-items: center; padding: 3rem 4rem; }
+  .hero img { width: 50%; margin-top: 0; margin-left: 2rem; }
+  .grid { flex-direction: row; justify-content: center; }
+  .card { width: 30%; }
+  .footer { display: flex; justify-content: space-between; padding: 1.5rem 4rem; text-align: left; }
+  .pricing .btn {
+    display: block;
+    width: 100%;
+  }
+}
